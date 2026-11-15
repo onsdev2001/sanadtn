@@ -86,7 +86,7 @@ The model combines standard clinical features (age, BMI, glucose, blood pressure
 ### 1. Clone and set up the Python environment
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sanadtn.git
+git clone https://github.com/onsdev2001/sanadtn.git
 cd sanadtn
 
 python -m venv venv
